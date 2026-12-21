@@ -1,0 +1,16 @@
+PMO Office Project Plan
+
+Project Name: PMO Office Inventory Management
+
+Objective:
+To maintain and track office inventory using Git and GitHub.
+
+Project Activities:
+1. Create the PMO-Office repository.
+2. Maintain office inventory records.
+3. Track inventory updates.
+4. Commit and push changes to GitHub.
+
+Project Owner: Prasad Jadhav
+
+Status: Lab Exercise
