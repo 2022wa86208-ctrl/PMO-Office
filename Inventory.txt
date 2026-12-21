@@ -7,3 +7,4 @@ Keyboard - 15
 Monitor - 10
 Printer - 2
 Headset - 8
+Webcam - 3
