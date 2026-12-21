@@ -1,0 +1,7 @@
+PMO Office Inventory
+
+Laptop - 10
+Desktop - 5
+Mouse - 15
+Keyboard - 15
+Monitor - 10
